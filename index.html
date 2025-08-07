@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Esther Isabel Ramos </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <img src="Esthe Ramos.jpg" alt="Fotografía del Diseñador" class="profile-photo">
+            <h1>Esther Isabel Ramos</h1>
+            <p class="tagline">"El diseño no es solo cómo se ve, es cómo se siente y transforma el mundo".</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>Acerca de Mí</h2>
+            <p>Soy una diseñadora gráfica que me apasionado el diseño editorial, la composición y tipografía, Mi enfoque se centra en crear publicaciones digitales que no solo sean funcionales, Considero que el diseño editorial es una forma de contar historias visuales, donde cada elemento tiene un propósito y contribuye a la experiencia del lector.</p>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portafolio</h2>
+            <div class="gallery">
+                <div class="portfolio-item">
+                    <img src="Libro Esther Ramos.jpg" alt="Descripción del Proyecto 1">
+                    <div class="overlay">
+                        <h3>Proyecto 1</h3>
+                        <p>Portada de libro realizada en la clase de Editorial.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="Revista.jpg" alt="Descripción del Proyecto 2">
+                    <div class="overlay">
+                        <h3>Proyecto 2</h3>
+                        <p>Revista realizada en la clase editorial.</p>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section id="contact">
+            <h2>Hablemos</h2>
+            <p>Si tienes un proyecto en mente o simplemente quieres saludar, envíame un mensaje.</p>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+            <div id="formStatus"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Esther Ramos. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
